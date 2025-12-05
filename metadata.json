@@ -1,0 +1,5 @@
+{
+  "name": "API PHẦN MỀM TẠO GIÁO ÁN (KẾ HOẠCH DẠY HỌC) CẤP TIỂU HỌC",
+  "description": "Một ứng dụng web tiên tiến sử dụng AI để tự động tạo giáo án (kế hoạch dạy học) chi tiết cho các cấp học THCS và THPT. Giáo viên có thể nhập tài liệu, hình ảnh sách giáo khoa, và tùy chỉnh cấu trúc để nhận được giáo án chuyên nghiệp, tiết kiệm thời gian và công sức.",
+  "requestFramePermissions": []
+}
